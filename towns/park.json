@@ -1,0 +1,20 @@
+{
+	"id": "park",
+	"name": "はずれの公園",
+	"owner": "onjmin",
+	"width": 800,
+	"left": "onjmin",
+	"right": null,
+	"spawn": { "x": 80, "y": 0 },
+	"sky": "#8fd3ff",
+	"ground": "#5a9b4a",
+	"objects": [
+		{ "src": "/assets/tree.png", "x": 96, "y": 0, "z": -2 },
+		{ "src": "/assets/bench.png", "x": 208, "y": 0, "z": -1, "collider": "floor", "box": [40, 12] },
+		{ "src": "/assets/bush.png", "x": 288, "y": 0, "z": 1 },
+		{ "src": "/assets/block.png", "x": 400, "y": 0, "collider": "solid" },
+		{ "src": "/assets/plank.png", "x": 480, "y": 64, "collider": "floor" },
+		{ "src": "/assets/tree.png", "x": 608, "y": 0, "z": -2 },
+		{ "src": "/assets/sign.png", "x": 736, "y": 0, "z": -1 }
+	]
+}

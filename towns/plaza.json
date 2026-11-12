@@ -1,0 +1,27 @@
+{
+	"id": "plaza",
+	"name": "中央広場",
+	"owner": "onjmin",
+	"width": 960,
+	"left": null,
+	"right": "onjmin",
+	"spawn": { "x": 96, "y": 0 },
+	"sky": "#1a2140",
+	"ground": "#2b3350",
+	"dark": 0.8,
+	"objects": [
+		{ "src": "/assets/tree.png", "x": 48, "y": 0, "z": -2 },
+		{ "src": "/assets/sign.png", "x": 144, "y": 0, "z": -1 },
+		{ "src": "/assets/lamp.png", "x": 240, "y": 0, "z": -1, "light": 110 },
+		{ "src": "/assets/bench.png", "x": 304, "y": 0, "z": -1, "collider": "floor", "box": [40, 12] },
+		{ "src": "/assets/bush.png", "x": 400, "y": 0, "z": 1 },
+		{ "src": "/assets/block.png", "x": 512, "y": 0, "collider": "solid" },
+		{ "src": "/assets/block.png", "x": 544, "y": 0, "collider": "solid" },
+		{ "src": "/assets/block.png", "x": 544, "y": 32, "collider": "solid" },
+		{ "src": "/assets/plank.png", "x": 624, "y": 96, "collider": "floor" },
+		{ "src": "/assets/plank.png", "x": 704, "y": 128, "collider": "floor" },
+		{ "src": "/assets/lamp.png", "x": 704, "y": 136, "z": -1, "light": 90 },
+		{ "src": "/assets/lamp.png", "x": 800, "y": 0, "z": -1, "light": 110 },
+		{ "src": "/assets/tree.png", "x": 896, "y": 0, "z": -2 }
+	]
+}

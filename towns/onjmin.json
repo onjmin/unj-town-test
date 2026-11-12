@@ -1,0 +1,27 @@
+{
+	"id": "onjmin",
+	"name": "おんJ民の箱庭",
+	"owner": "onjmin",
+	"width": 1280,
+	"left": "plaza",
+	"right": "park",
+	"spawn": { "x": 160, "y": 0 },
+	"sky": "#141a33",
+	"ground": "#27304a",
+	"dark": 0.85,
+	"objects": [
+		{ "src": "/assets/lamp.png", "x": 64, "y": 0, "z": -1, "light": 100 },
+		{ "src": "/assets/house.png", "x": 240, "y": 0, "z": -2, "light": 70 },
+		{ "src": "/assets/plank.png", "x": 240, "y": 72, "collider": "floor", "box": [80, 8] },
+		{ "src": "/assets/bush.png", "x": 336, "y": 0, "z": 1 },
+		{ "src": "/assets/tree.png", "x": 448, "y": 0, "z": -2 },
+		{ "src": "/assets/lamp.png", "x": 560, "y": 0, "z": -1, "light": 120 },
+		{ "src": "/assets/bench.png", "x": 624, "y": 0, "z": -1, "collider": "floor", "box": [40, 12] },
+		{ "src": "/assets/plank.png", "x": 768, "y": 48, "collider": "floor" },
+		{ "src": "/assets/plank.png", "x": 848, "y": 96, "collider": "floor" },
+		{ "src": "/assets/plank.png", "x": 928, "y": 144, "collider": "floor" },
+		{ "src": "/assets/lamp.png", "x": 928, "y": 152, "z": -1, "light": 100 },
+		{ "src": "/assets/tree.png", "x": 1072, "y": 0, "z": -2 },
+		{ "src": "/assets/lamp.png", "x": 1200, "y": 0, "z": -1, "light": 100 }
+	]
+}
